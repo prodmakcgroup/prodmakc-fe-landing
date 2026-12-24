@@ -7,6 +7,7 @@
   --text-light: #666666;
   --white: #ffffff;
   --light-bg: #f9f9f9;
+  --light-bg-alpha: rgba(249, 249, 249, 0.9);
 }
 
 * {
@@ -41,7 +42,7 @@ nav {
   justify-content: space-between;
   align-items: center;
   padding: 1.5rem 5%;
-  background-color: var(--white);
+  background-color: var(--light-bg-alpha);
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
   position: sticky;
   top: 0;
