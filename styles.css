@@ -1,12 +1,12 @@
 /* --- CSS VARIABLES & RESET --- */
 :root {
-  --primary-color: #4caf50; /* Fresh Green */
-  --secondary-color: #2e7d32; /* Darker Green */
-  --accent-color: #ff9800; /* Orange for CTA */
-  --text-dark: #333333;
-  --text-light: #666666;
-  --white: #ffffff;
-  --light-bg: #f9f9f9;
+  --primary-color: rgb(76, 175, 80); /* Fresh Green */
+  --secondary-color: rgb(46, 125, 50); /* Darker Green */
+  --accent-color: rgb(255, 152, 0); /* Orange for CTA */
+  --text-dark: rgb(51, 51, 51);
+  --text-light: rgb(102, 102, 102);
+  --white: rgb(255, 255, 255);
+  --light-bg: rgb(249, 249, 249);
   --light-bg-alpha: rgba(249, 249, 249, 0.9);
 }
 
@@ -212,8 +212,8 @@ nav {
 
 /* --- FOOTER --- */
 footer {
-  background-color: #222;
-  color: #ddd;
+  background-color: rgb(34, 34, 34);
+  color: rgb(221, 221, 221);
   padding: 3rem 5%;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -235,7 +235,7 @@ footer a:hover {
   grid-column: 1 / -1;
   text-align: center;
   padding-top: 2rem;
-  border-top: 1px solid #444;
+  border-top: 1px solid rgb(68, 68, 68);
   margin-top: 2rem;
   font-size: 0.8rem;
 }
